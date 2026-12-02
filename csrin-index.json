@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-28T19:52:14.717281+00:00",
+  "generatedAt": "2026-12-02T19:53:39.188947+00:00",
   "provider": "cs.rin.ru",
   "sourceForum": null,
-  "discoveredTopics": 25,
+  "discoveredTopics": 2,
   "releases": [
     {
       "provider": "cs.rin.ru",
@@ -15256,6 +15256,53 @@
       "edition": null,
       "includesDlc": null,
       "isLatestVersion": true,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
+    {
+      "provider": "cs.rin.ru",
+      "title": "DRAGON QUEST MONSTERS The Withered World",
+      "releaseName": "DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT",
+      "gameTitle": "DRAGON QUEST MONSTERS The Withered World",
+      "steamAppId": null,
+      "buildId": null,
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=199047",
+          "host": "cs.rin.ru",
+          "label": "DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT.7z",
+          "role": "Download Link",
+          "sha256": "d8b68918b476e2c03df644d99365a88e9b668499343d4d2acea1670f8443f735",
+          "size": 15545874,
+          "filename": "DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT.7z"
+        }
+      ],
+      "sourceTopicId": 159345,
+      "sourcePostId": 3636546,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3636546#p3636546",
+      "postedAt": null,
+      "text": "DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT Attachment: DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT.7z [14.83 MiB] Downloaded 278 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "combined-or-unspecified"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
       "updateNotes": [],
       "supersedesPreviousLink": false,
       "nfoReleaseDate": null,
