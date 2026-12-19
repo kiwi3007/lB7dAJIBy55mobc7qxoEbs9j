@@ -1,10 +1,346 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-15T20:18:50.935711+00:00",
+  "generatedAt": "2026-12-19T20:31:00.772433+00:00",
   "provider": "cs.rin.ru",
   "sourceForum": null,
-  "discoveredTopics": 2,
+  "discoveredTopics": 26,
   "releases": [
+    {
+      "provider": "cs.rin.ru",
+      "title": "Sonic Racing CrossWorlds",
+      "releaseName": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT",
+      "gameTitle": "Sonic Racing CrossWorlds",
+      "steamAppId": null,
+      "buildId": "26725454",
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=199934",
+          "host": "cs.rin.ru",
+          "label": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT.7z",
+          "role": null,
+          "sha256": "07ba81aeee095f1b8bc790dcd19edae488cb46086c6fecb9a5466f3d32f1cea6",
+          "size": 15427756,
+          "filename": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT.7z"
+        },
+        {
+          "url": "https://vikingfile.com/f/fh9ctnQmnm",
+          "host": "vikingfile.com",
+          "label": "Game files",
+          "role": "Game files",
+          "sha256": null,
+          "size": null,
+          "filename": null
+        }
+      ],
+      "sourceTopicId": 159345,
+      "sourcePostId": 3644218,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644218#p3644218",
+      "postedAt": "2026-12-15T06:32",
+      "text": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT Attachment: Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 297 times Game files: https://vikingfile.com/f/fh9ctnQmnm The release is for the Steam build 26725454 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "game-files"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
+    {
+      "provider": "cs.rin.ru",
+      "title": "Jurassic World Evolution 3",
+      "releaseName": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT",
+      "gameTitle": "Jurassic World Evolution 3",
+      "steamAppId": null,
+      "buildId": "27269404",
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=199921",
+          "host": "cs.rin.ru",
+          "label": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT.7z",
+          "role": null,
+          "sha256": "3c9431c7ce44f83923d69b47d8f92e2a72ac67924b82a0531dfee3dd92ae14f0",
+          "size": 15542731,
+          "filename": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT.7z"
+        },
+        {
+          "url": "https://vikingfile.com/f/9RozNmfJ1V",
+          "host": "vikingfile.com",
+          "label": "Game files",
+          "role": "Game files",
+          "sha256": null,
+          "size": null,
+          "filename": null
+        }
+      ],
+      "sourceTopicId": 152411,
+      "sourcePostId": 3644208,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644208#p3644208",
+      "postedAt": "2026-12-15T05:33",
+      "text": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT Attachment: Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 246 times Game files: https://vikingfile.com/f/9RozNmfJ1V The release is for the Steam build 27269404 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "game-files"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
+    {
+      "provider": "cs.rin.ru",
+      "title": "Planet Coaster 2",
+      "releaseName": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT",
+      "gameTitle": "Planet Coaster 2",
+      "steamAppId": null,
+      "buildId": "27206831",
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=199890",
+          "host": "cs.rin.ru",
+          "label": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT.7z",
+          "role": null,
+          "sha256": "91f229e575e6ca15ad4fcac3ae5bccc9caf1337d94381265476d5fe651116981",
+          "size": 15431857,
+          "filename": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT.7z"
+        },
+        {
+          "url": "https://vikingfile.com/f/pi9aaKC0dv",
+          "host": "vikingfile.com",
+          "label": "Game files",
+          "role": "Game files",
+          "sha256": null,
+          "size": null,
+          "filename": null
+        }
+      ],
+      "sourceTopicId": 142014,
+      "sourcePostId": 3644187,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644187#p3644187",
+      "postedAt": "2026-12-15T04:31",
+      "text": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT Attachment: Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 148 times Game files: https://vikingfile.com/f/pi9aaKC0dv The release is for the Steam build 27206831 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "game-files"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
+    {
+      "provider": "cs.rin.ru",
+      "title": "Planet Zoo 2",
+      "releaseName": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT",
+      "gameTitle": "Planet Zoo 2",
+      "steamAppId": null,
+      "buildId": "27267441",
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=199883",
+          "host": "cs.rin.ru",
+          "label": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT.7z",
+          "role": null,
+          "sha256": "403dc139e0320e22013e14f0a9d0a208b4563cea8fd84ba26631cbb26862354c",
+          "size": 15542659,
+          "filename": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT.7z"
+        },
+        {
+          "url": "https://vikingfile.com/f/7uVTLTJlvn",
+          "host": "vikingfile.com",
+          "label": "Game files",
+          "role": "Game files",
+          "sha256": null,
+          "size": null,
+          "filename": null
+        }
+      ],
+      "sourceTopicId": 156435,
+      "sourcePostId": 3644103,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644103#p3644103",
+      "postedAt": "2026-12-14T23:47",
+      "text": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 180 times Game files: https://vikingfile.com/f/7uVTLTJlvn The release is for the Steam build 27267441 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "game-files"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
+    {
+      "provider": "cs.rin.ru",
+      "title": "WWE 2K26",
+      "releaseName": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT",
+      "gameTitle": "WWE 2K26",
+      "steamAppId": null,
+      "buildId": "26478166",
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=199817",
+          "host": "cs.rin.ru",
+          "label": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT.7z",
+          "role": null,
+          "sha256": "86cbb2500a4c08e37010712c56956cadbd7b49f2d421275b8d2c802924c7d8dd",
+          "size": 18963377,
+          "filename": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT.7z"
+        },
+        {
+          "url": "https://vikingfile.com/f/1FpojR313a",
+          "host": "vikingfile.com",
+          "label": "Game files",
+          "role": "Game files",
+          "sha256": null,
+          "size": null,
+          "filename": null
+        }
+      ],
+      "sourceTopicId": 159345,
+      "sourcePostId": 3643515,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3643515#p3643515",
+      "postedAt": "2026-12-13T20:27",
+      "text": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT Attachment: WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT.7z [18.08 MiB] Downloaded 260 times Game files: https://vikingfile.com/f/1FpojR313a The release is for the Steam build 26478166 Credits to highernowama for the unlocker. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "game-files"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
+    {
+      "provider": "cs.rin.ru",
+      "title": "Crimson Desert Enhanced",
+      "releaseName": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT",
+      "gameTitle": "Crimson Desert Enhanced",
+      "steamAppId": null,
+      "buildId": "27311688",
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=199668",
+          "host": "cs.rin.ru",
+          "label": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT.7z",
+          "role": null,
+          "sha256": "f9d7b859523115f46639631c910959205babc6055e8ef2fa1802d4d667be7ef3",
+          "size": 15539241,
+          "filename": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT.7z"
+        },
+        {
+          "url": "https://vikingfile.com/f/0I5dEXbogK",
+          "host": "vikingfile.com",
+          "label": "Game files",
+          "role": "Game files",
+          "sha256": null,
+          "size": null,
+          "filename": null
+        }
+      ],
+      "sourceTopicId": 145140,
+      "sourcePostId": 3642165,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3642165#p3642165",
+      "postedAt": "2026-12-11T13:18",
+      "text": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 1290 times Game files: https://vikingfile.com/f/0I5dEXbogK The release is for the Steam build 27311688 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "game-files"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
     {
       "provider": "cs.rin.ru",
       "title": "FINAL FANTASY RESONANCE",
@@ -40,7 +376,7 @@
       "sourcePostId": 3641475,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3641475#p3641475",
       "postedAt": "2026-12-10T14:45",
-      "text": "FINAL.FANTASY.RESONANCE.Update.v1.0.2.0.Crack.Only-ARTIFACT Attachment: FINAL.FANTASY.RESONANCE.Update.v1.0.2.0.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 338 times Game files: https://vikingfile.com/f/mkX7XMm6Al The release is for the Steam build 27109489 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "FINAL.FANTASY.RESONANCE.Update.v1.0.2.0.Crack.Only-ARTIFACT Attachment: FINAL.FANTASY.RESONANCE.Update.v1.0.2.0.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 500 times Game files: https://vikingfile.com/f/mkX7XMm6Al The release is for the Steam build 27109489 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -96,7 +432,7 @@
       "sourcePostId": 3641473,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3641473#p3641473",
       "postedAt": "2026-12-10T14:44",
-      "text": "ACE.COMBAT.8.WINGS.OF.THEVE.Update.v1.02.000.Crack.Only-ARTIFACT Attachment: ACE.COMBAT.8.WINGS.OF.THEVE.Update.v1.02.000.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 213 times Game files: https://vikingfile.com/f/b9MqU8JxVY The release is for the Steam build 26581806 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "ACE.COMBAT.8.WINGS.OF.THEVE.Update.v1.02.000.Crack.Only-ARTIFACT Attachment: ACE.COMBAT.8.WINGS.OF.THEVE.Update.v1.02.000.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 562 times Game files: https://vikingfile.com/f/b9MqU8JxVY The release is for the Steam build 26581806 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -152,7 +488,7 @@
       "sourcePostId": 3641272,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3641272#p3641272",
       "postedAt": "2026-12-10T07:51",
-      "text": "Crimson.Desert.Enhanced.Update.v2.07.00.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.07.00.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 722 times Game files: https://vikingfile.com/f/92uQCJ3Yqk The release is for the Steam build 27279318 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.07.00.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.07.00.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 822 times Game files: https://vikingfile.com/f/92uQCJ3Yqk The release is for the Steam build 27279318 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -208,7 +544,7 @@
       "sourcePostId": 3641003,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3641003#p3641003",
       "postedAt": "2026-12-09T19:16",
-      "text": "Football.Manager.27.Update.v27.2.0.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Update.v27.2.0.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 822 times Game files: https://vikingfile.com/f/8YXpUIi76P The release is for the Steam build 27154886 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Football.Manager.27.Update.v27.2.0.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Update.v27.2.0.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 1479 times Game files: https://vikingfile.com/f/8YXpUIi76P The release is for the Steam build 27154886 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -264,7 +600,7 @@
       "sourcePostId": 3641002,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3641002#p3641002",
       "postedAt": "2026-12-09T19:16",
-      "text": "Phantom.Blade.Zero.Update.v1.0304629.Crack.Only-ARTIFACT Attachment: Phantom.Blade.Zero.Update.v1.0304629.Crack.Only-ARTIFACT.7z [14.85 MiB] Downloaded 928 times Game files: https://vikingfile.com/f/3C9J7wsgiO The release is for the Steam build 26936481 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Phantom.Blade.Zero.Update.v1.0304629.Crack.Only-ARTIFACT Attachment: Phantom.Blade.Zero.Update.v1.0304629.Crack.Only-ARTIFACT.7z [14.85 MiB] Downloaded 1526 times Game files: https://vikingfile.com/f/3C9J7wsgiO The release is for the Steam build 26936481 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -320,7 +656,7 @@
       "sourcePostId": 3641001,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3641001#p3641001",
       "postedAt": "2026-12-09T19:16",
-      "text": "Crimson.Desert.Enhanced.Update.v2.06.01.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.06.01.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 559 times Game files: https://vikingfile.com/f/RxIgM3ppJm The release is for the Steam build 27031466 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.06.01.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.06.01.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 585 times Game files: https://vikingfile.com/f/RxIgM3ppJm The release is for the Steam build 27031466 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -376,7 +712,7 @@
       "sourcePostId": 3641000,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3641000#p3641000",
       "postedAt": "2026-12-09T19:15",
-      "text": "Planet.Zoo.2.Update.v1.0.14.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Update.v1.0.14.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 183 times Game files: https://vikingfile.com/f/d00RJygJDL The release is for the Steam build 27123509 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Planet.Zoo.2.Update.v1.0.14.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Update.v1.0.14.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 226 times Game files: https://vikingfile.com/f/d00RJygJDL The release is for the Steam build 27123509 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -432,7 +768,7 @@
       "sourcePostId": 3640997,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3640997#p3640997",
       "postedAt": "2026-12-09T19:15",
-      "text": "STAR.WARS.Galactic.Racer.Update.v39509700.Crack.Only-ARTIFACT Attachment: STAR.WARS.Galactic.Racer.Update.v39509700.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 253 times Game files: https://vikingfile.com/f/3boUU8mUqD The release is for the Steam build 27200067 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "STAR.WARS.Galactic.Racer.Update.v39509700.Crack.Only-ARTIFACT Attachment: STAR.WARS.Galactic.Racer.Update.v39509700.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 344 times Game files: https://vikingfile.com/f/3boUU8mUqD The release is for the Steam build 27200067 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -488,7 +824,7 @@
       "sourcePostId": 3637649,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3637649#p3637649",
       "postedAt": "2026-12-03T21:16",
-      "text": "Rayman.Legends.Retold.Crack.Only-ARTIFACT Attachment: Rayman.Legends.Retold.Crack.Only-ARTIFACT.7z [8.75 MiB] Downloaded 2759 times Game files: https://vikingfile.com/f/wQ194v7MU3 The release includes all DLC and supports only the Ubisoft build. Credits to demde for Uplay r2 Emulator. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Rayman.Legends.Retold.Crack.Only-ARTIFACT Attachment: Rayman.Legends.Retold.Crack.Only-ARTIFACT.7z [8.75 MiB] Downloaded 2897 times Game files: https://vikingfile.com/f/wQ194v7MU3 The release includes all DLC and supports only the Ubisoft build. Credits to demde for Uplay r2 Emulator. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -544,7 +880,7 @@
       "sourcePostId": 3637648,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3637648#p3637648",
       "postedAt": "2026-12-03T21:16",
-      "text": "Rayman.Origins.Enhanced.Edition.Crack.Only-ARTIFACT Attachment: Rayman.Origins.Enhanced.Edition.Crack.Only-ARTIFACT.7z [8.78 MiB] Downloaded 686 times Game files: https://vikingfile.com/f/9C12bdryO4 The release supports only the Ubisoft build. Credits to demde for Uplay r2 Emulator. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Rayman.Origins.Enhanced.Edition.Crack.Only-ARTIFACT Attachment: Rayman.Origins.Enhanced.Edition.Crack.Only-ARTIFACT.7z [8.78 MiB] Downloaded 763 times Game files: https://vikingfile.com/f/9C12bdryO4 The release supports only the Ubisoft build. Credits to demde for Uplay r2 Emulator. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -591,7 +927,7 @@
       "sourcePostId": 3636546,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3636546#p3636546",
       "postedAt": "2026-12-02T03:00",
-      "text": "DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT Attachment: DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT.7z [14.83 MiB] Downloaded 927 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT Attachment: DRAGON.QUEST.MONSTERS.The.Withered.World.Crack.Only-ARTIFACT.7z [14.83 MiB] Downloaded 953 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -647,7 +983,7 @@
       "sourcePostId": 3632902,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3632902#p3632902",
       "postedAt": "2026-11-25T02:47",
-      "text": "Hogwarts.Legacy.Update.v2153883.Crack.Only-ARTIFACT Attachment: Hogwarts.Legacy.Update.v2153883.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 338 times Game files: https://vikingfile.com/f/7sompH82er The release is for the Steam build 26175237 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Hogwarts.Legacy.Update.v2153883.Crack.Only-ARTIFACT Attachment: Hogwarts.Legacy.Update.v2153883.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 365 times Game files: https://vikingfile.com/f/7sompH82er The release is for the Steam build 26175237 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -703,7 +1039,7 @@
       "sourcePostId": 3632862,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3632862#p3632862",
       "postedAt": "2026-11-25T00:50",
-      "text": "F1.25.Update.v1.0.145.2472.Crack.Only-ARTIFACT Attachment: F1.25.Update.v1.0.145.2472.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 302 times Game files: https://vikingfile.com/f/tdwtuhEHHk The release is for the Steam build 26566308 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "F1.25.Update.v1.0.145.2472.Crack.Only-ARTIFACT Attachment: F1.25.Update.v1.0.145.2472.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 336 times Game files: https://vikingfile.com/f/tdwtuhEHHk The release is for the Steam build 26566308 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -759,7 +1095,7 @@
       "sourcePostId": 3632744,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3632744#p3632744",
       "postedAt": "2026-11-24T21:21",
-      "text": "Football.Manager.27.Update.v27.1.1.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Update.v27.1.1.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 1992 times Game files: https://vikingfile.com/f/7jB6auVN5X The release is for the Steam build 26797085 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Football.Manager.27.Update.v27.1.1.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Update.v27.1.1.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 2078 times Game files: https://vikingfile.com/f/7jB6auVN5X The release is for the Steam build 26797085 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -815,7 +1151,7 @@
       "sourcePostId": 3629923,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3629923#p3629923",
       "postedAt": "2026-11-19T12:42",
-      "text": "Crimson.Desert.Enhanced.Update.v2.05.01.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.05.01.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 2217 times Game files: https://vikingfile.com/f/fAhjX3LhtR The release is for the Steam build 26776744 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.05.01.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.05.01.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 2220 times Game files: https://vikingfile.com/f/fAhjX3LhtR The release is for the Steam build 26776744 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -871,7 +1207,7 @@
       "sourcePostId": 3626327,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3626327#p3626327",
       "postedAt": "2026-11-13T12:05",
-      "text": "Crimson.Desert.Enhanced.Update.v2.05.00.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.05.00.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 1656 times Game files: https://vikingfile.com/f/V1iItLteYA The release is for the Steam build 26636958 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.05.00.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.05.00.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 1661 times Game files: https://vikingfile.com/f/V1iItLteYA The release is for the Steam build 26636958 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
@@ -918,7 +1254,7 @@
       "sourcePostId": 3624617,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3624617#p3624617",
       "postedAt": "2026-11-10T20:50",
-      "text": "Stellar.Blade.Update.v1.5.0.Crack.Only-ARTIFACT Attachment: Stellar.Blade.Update.v1.5.0.Crack.Only-ARTIFACT.7z [14.78 MiB] Downloaded 904 times The release is for the Steam build 26123051 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Stellar.Blade.Update.v1.5.0.Crack.Only-ARTIFACT Attachment: Stellar.Blade.Update.v1.5.0.Crack.Only-ARTIFACT.7z [14.78 MiB] Downloaded 994 times The release is for the Steam build 26123051 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -965,7 +1301,7 @@
       "sourcePostId": 3624491,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3624491#p3624491",
       "postedAt": "2026-11-10T18:11",
-      "text": "Football.Manager.27.Update.v27.0.1.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Update.v27.0.1.Crack.Only-ARTIFACT.7z [14.83 MiB] Downloaded 1332 times The release is for the Steam build 26385295 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Football.Manager.27.Update.v27.0.1.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Update.v27.0.1.Crack.Only-ARTIFACT.7z [14.83 MiB] Downloaded 1462 times The release is for the Steam build 26385295 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1012,7 +1348,7 @@
       "sourcePostId": 3624488,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3624488#p3624488",
       "postedAt": "2026-11-10T18:11",
-      "text": "Planet.Zoo.2.Update.v1.0.10.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Update.v1.0.10.Crack.Only-ARTIFACT.7z [14.84 MiB] Downloaded 281 times The release is for the Steam build 26463268 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Planet.Zoo.2.Update.v1.0.10.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Update.v1.0.10.Crack.Only-ARTIFACT.7z [14.84 MiB] Downloaded 282 times The release is for the Steam build 26463268 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1059,7 +1395,7 @@
       "sourcePostId": 3624486,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3624486#p3624486",
       "postedAt": "2026-11-10T18:11",
-      "text": "Crimson.Desert.Enhanced.Update.v2.04.08.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.04.08.Crack.Only-ARTIFACT.7z [14.83 MiB] Downloaded 1468 times The release is for the Steam build 26480942 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.04.08.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.04.08.Crack.Only-ARTIFACT.7z [14.83 MiB] Downloaded 1471 times The release is for the Steam build 26480942 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1106,7 +1442,7 @@
       "sourcePostId": 3620614,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3620614#p3620614",
       "postedAt": "2026-11-04T13:17",
-      "text": "Phantom.Blade.Zero.Update.v1.0302256.Crack.Only-ARTIFACT Attachment: Phantom.Blade.Zero.Update.v1.0302256.Crack.Only-ARTIFACT.7z [14.85 MiB] Downloaded 5631 times The release is for the Steam build 26367565 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Phantom.Blade.Zero.Update.v1.0302256.Crack.Only-ARTIFACT Attachment: Phantom.Blade.Zero.Update.v1.0302256.Crack.Only-ARTIFACT.7z [14.85 MiB] Downloaded 5656 times The release is for the Steam build 26367565 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1153,7 +1489,7 @@
       "sourcePostId": 3620613,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3620613#p3620613",
       "postedAt": "2026-11-04T13:17",
-      "text": "Crimson.Desert.Enhanced.Update.v2.04.06.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.04.06.Crack.Only-ARTIFACT.7z [14.85 MiB] Downloaded 1630 times The release is for the Steam build 26423874 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.04.06.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.04.06.Crack.Only-ARTIFACT.7z [14.85 MiB] Downloaded 1643 times The release is for the Steam build 26423874 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1200,7 +1536,7 @@
       "sourcePostId": 3620611,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3620611#p3620611",
       "postedAt": "2026-11-04T13:17",
-      "text": "Assassins.Creed.Black.Flag.Resynced.Update.v1.0.8.Crack.Only-ARTIFACT Attachment: Assassins.Creed.Black.Flag.Resynced.Update.v1.0.8.Crack.Only-ARTIFACT.7z [8.64 MiB] Downloaded 1391 times The release is for the Steam build 25795103 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Assassins.Creed.Black.Flag.Resynced.Update.v1.0.8.Crack.Only-ARTIFACT Attachment: Assassins.Creed.Black.Flag.Resynced.Update.v1.0.8.Crack.Only-ARTIFACT.7z [8.64 MiB] Downloaded 1437 times The release is for the Steam build 25795103 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1247,7 +1583,7 @@
       "sourcePostId": 3620323,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3620323#p3620323",
       "postedAt": "2026-11-04T00:07",
-      "text": "Football.Manager.27.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 2349 times The release is for the Steam build 26340721 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Football.Manager.27.Crack.Only-ARTIFACT Attachment: Football.Manager.27.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 2400 times The release is for the Steam build 26340721 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1294,7 +1630,7 @@
       "sourcePostId": 3620131,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3620131#p3620131",
       "postedAt": "2026-11-03T19:30",
-      "text": "F1.25.Update.v1.0.141.7865.Crack.Only-ARTIFACT Attachment: F1.25.Update.v1.0.141.7865.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 454 times The release is for the Steam build 25251167 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "F1.25.Update.v1.0.141.7865.Crack.Only-ARTIFACT Attachment: F1.25.Update.v1.0.141.7865.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 459 times The release is for the Steam build 25251167 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1341,7 +1677,7 @@
       "sourcePostId": 3620130,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3620130#p3620130",
       "postedAt": "2026-11-03T19:30",
-      "text": "Crimson.Desert.Enhanced.Update.v2.04.05.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.04.05.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 1088 times The release is for the Steam build 26361219 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.04.05.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.04.05.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 1105 times The release is for the Steam build 26361219 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1435,7 +1771,7 @@
       "sourcePostId": 3619592,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3619592#p3619592",
       "postedAt": "2026-11-02T21:33",
-      "text": "Planet.Zoo.2.Crackfix-ARTIFACT Attachment: Planet.Zoo.2.Crackfix-ARTIFACT.7z [14.83 MiB] Downloaded 311 times Fixed instability and crashes that could occur. Mods now also load and work properly. The release is for the Steam build 26164034 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Planet.Zoo.2.Crackfix-ARTIFACT Attachment: Planet.Zoo.2.Crackfix-ARTIFACT.7z [14.83 MiB] Downloaded 312 times Fixed instability and crashes that could occur. Mods now also load and work properly. The release is for the Steam build 26164034 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1564,7 +1900,7 @@
       "sourcePostId": 3616275,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3616275#p3616275",
       "postedAt": "2026-10-29T06:18",
-      "text": "Phantom.Blade.Zero.Crack.Only-ARTIFACT Attachment: Phantom.Blade.Zero.Crack.Only-ARTIFACT.7z [14.8 MiB] Downloaded 13701 times You must run the VBS.cmd script included in the release even if you are using other tools to disable DSE. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Phantom.Blade.Zero.Crack.Only-ARTIFACT Attachment: Phantom.Blade.Zero.Crack.Only-ARTIFACT.7z [14.8 MiB] Downloaded 13752 times You must run the VBS.cmd script included in the release even if you are using other tools to disable DSE. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1611,7 +1947,7 @@
       "sourcePostId": 3616132,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3616132#p3616132",
       "postedAt": "2026-10-28T23:11",
-      "text": "Planet.Zoo.2.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Crack.Only-ARTIFACT.7z [14.81 MiB] Downloaded 751 times You must run the VBS.cmd script included in the release even if you are using other tools to disable DSE. The release is for the Steam build 26164034 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Planet.Zoo.2.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Crack.Only-ARTIFACT.7z [14.81 MiB] Downloaded 758 times You must run the VBS.cmd script included in the release even if you are using other tools to disable DSE. The release is for the Steam build 26164034 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1658,7 +1994,7 @@
       "sourcePostId": 3616131,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3616131#p3616131",
       "postedAt": "2026-10-28T23:10",
-      "text": "STAR.WARS.Galactic.Racer.Crack.Only-ARTIFACT Attachment: STAR.WARS.Galactic.Racer.Crack.Only-ARTIFACT.7z [14.81 MiB] Downloaded 1705 times You must run the VBS.cmd script included in the release even if you are using other tools to disable DSE. The release is for the Steam build 26133805 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "STAR.WARS.Galactic.Racer.Crack.Only-ARTIFACT Attachment: STAR.WARS.Galactic.Racer.Crack.Only-ARTIFACT.7z [14.81 MiB] Downloaded 1707 times You must run the VBS.cmd script included in the release even if you are using other tools to disable DSE. The release is for the Steam build 26133805 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1740,7 +2076,7 @@
       "sourcePostId": 3613053,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3613053#p3613053",
       "postedAt": "2026-10-23T20:48",
-      "text": "FINAL.FANTASY.RESONANCE.Crack.Only-ARTIFACT Attachment: FINAL.FANTASY.RESONANCE.Crack.Only-ARTIFACT.7z [14.8 MiB] Downloaded 3200 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "FINAL.FANTASY.RESONANCE.Crack.Only-ARTIFACT Attachment: FINAL.FANTASY.RESONANCE.Crack.Only-ARTIFACT.7z [14.8 MiB] Downloaded 3202 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1787,7 +2123,7 @@
       "sourcePostId": 3600420,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3600420#p3600420",
       "postedAt": "2026-10-02T07:38",
-      "text": "Total.War.WARHAMMER.III.Update.v9.0.2.Crack.Only-ARTIFACT Attachment: Total.War.WARHAMMER.III.Update.v9.0.2.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 1006 times The release is for the Steam build 25649450 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Total.War.WARHAMMER.III.Update.v9.0.2.Crack.Only-ARTIFACT Attachment: Total.War.WARHAMMER.III.Update.v9.0.2.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 1025 times The release is for the Steam build 25649450 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1834,7 +2170,7 @@
       "sourcePostId": 3600358,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3600358#p3600358",
       "postedAt": "2026-10-02T03:58",
-      "text": "Jurassic.World.Evolution.3.Update.v1.5.2.Crack.Only-ARTIFACT Attachment: Jurassic.World.Evolution.3.Update.v1.5.2.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 492 times The release is for the Steam build 25482559 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Jurassic.World.Evolution.3.Update.v1.5.2.Crack.Only-ARTIFACT Attachment: Jurassic.World.Evolution.3.Update.v1.5.2.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 500 times The release is for the Steam build 25482559 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1928,7 +2264,7 @@
       "sourcePostId": 3600241,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3600241#p3600241",
       "postedAt": "2026-10-01T22:59",
-      "text": "Two.Point.Museum.Update.v12.0.243206.Crack.Only-ARTIFACT Attachment: Two.Point.Museum.Update.v12.0.243206.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 297 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Two.Point.Museum.Update.v12.0.243206.Crack.Only-ARTIFACT Attachment: Two.Point.Museum.Update.v12.0.243206.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 301 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -1975,7 +2311,7 @@
       "sourcePostId": 3599636,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3599636#p3599636",
       "postedAt": "2026-10-01T09:04",
-      "text": "Two.Point.Museum.Update.v11.0.234399.Crack.Only-ARTIFACT Attachment: Two.Point.Museum.Update.v11.0.234399.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 163 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Two.Point.Museum.Update.v11.0.234399.Crack.Only-ARTIFACT Attachment: Two.Point.Museum.Update.v11.0.234399.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 164 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -2022,7 +2358,7 @@
       "sourcePostId": 3599612,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3599612#p3599612",
       "postedAt": "2026-10-01T07:45",
-      "text": "Crimson.Desert.Enhanced.Update.v2.03.02.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.03.02.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 1618 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.03.02.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.03.02.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 1623 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -2069,7 +2405,7 @@
       "sourcePostId": 3599559,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3599559#p3599559",
       "postedAt": "2026-10-01T05:42",
-      "text": "Hello.Kitty.Island.Adventure.Update.v2.18.1.Crack.Only-ARTIFACT Attachment: Hello.Kitty.Island.Adventure.Update.v2.18.1.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 341 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Hello.Kitty.Island.Adventure.Update.v2.18.1.Crack.Only-ARTIFACT Attachment: Hello.Kitty.Island.Adventure.Update.v2.18.1.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 359 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -2198,7 +2534,7 @@
       "sourcePostId": 3597852,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3597852#p3597852",
       "postedAt": "2026-09-28T23:00",
-      "text": "ACE.COMBAT.8.WINGS.OF.THEVE.Crack.Only-ARTIFACT Attachment: ACE.COMBAT.8.WINGS.OF.THEVE.Crack.Only-ARTIFACT.7z [14.7 MiB] Downloaded 4340 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "ACE.COMBAT.8.WINGS.OF.THEVE.Crack.Only-ARTIFACT Attachment: ACE.COMBAT.8.WINGS.OF.THEVE.Crack.Only-ARTIFACT.7z [14.7 MiB] Downloaded 4386 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -2499,7 +2835,7 @@
       "sourcePostId": 3597328,
       "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3597328#p3597328",
       "postedAt": "2026-09-28T00:03",
-      "text": "EA.SPORTS.FC.27.Crack.Only-ARTIFACT Attachment: EA.SPORTS.FC.27.Crack.Only-ARTIFACT.7z [216.08 MiB] Downloaded 3776 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "EA.SPORTS.FC.27.Crack.Only-ARTIFACT Attachment: EA.SPORTS.FC.27.Crack.Only-ARTIFACT.7z [216.08 MiB] Downloaded 3785 times This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "combined-or-unspecified"
       ],
@@ -15877,307 +16213,27 @@
     },
     {
       "provider": "cs.rin.ru",
-      "title": "Sonic Racing CrossWorlds",
-      "releaseName": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT",
-      "gameTitle": "Sonic Racing CrossWorlds",
-      "steamAppId": null,
-      "buildId": "26725454",
-      "version": null,
-      "sha256": null,
-      "author": "artifact",
-      "releaseType": "hypervisor",
-      "links": [
-        {
-          "url": "https://cs.rin.ru/forum/download/file.php?id=199934",
-          "host": "cs.rin.ru",
-          "label": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT.7z",
-          "role": null,
-          "sha256": "07ba81aeee095f1b8bc790dcd19edae488cb46086c6fecb9a5466f3d32f1cea6",
-          "size": 15427756,
-          "filename": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT.7z"
-        },
-        {
-          "url": "https://vikingfile.com/f/fh9ctnQmnm",
-          "host": "vikingfile.com",
-          "label": "Game files",
-          "role": "Game files",
-          "sha256": null,
-          "size": null,
-          "filename": null
-        }
-      ],
-      "sourceTopicId": 159345,
-      "sourcePostId": 3644218,
-      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644218#p3644218",
-      "postedAt": null,
-      "text": "Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT Attachment: Sonic.Racing.CrossWorlds.Update.v2.0.1.Crack.Only-ARTIFACT.7z [14.71 MiB] Downloaded 143 times Game files: https://vikingfile.com/f/fh9ctnQmnm The release is for the Steam build 26725454 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
-      "packageTypes": [
-        "game-files"
-      ],
-      "cpuRequirements": [],
-      "supportedCpuVendors": [],
-      "edition": null,
-      "includesDlc": null,
-      "isLatestVersion": false,
-      "updateNotes": [],
-      "supersedesPreviousLink": false,
-      "nfoReleaseDate": null,
-      "shopReleaseDate": null,
-      "nfoReleaseType": null,
-      "nfoKind": null,
-      "nfoFormat": null,
-      "protection": null,
-      "hashAlgorithm": null,
-      "hashValue": null,
-      "requiresConfirmation": true
-    },
-    {
-      "provider": "cs.rin.ru",
-      "title": "Jurassic World Evolution 3",
-      "releaseName": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT",
-      "gameTitle": "Jurassic World Evolution 3",
-      "steamAppId": null,
-      "buildId": "27269404",
-      "version": null,
-      "sha256": null,
-      "author": "artifact",
-      "releaseType": "hypervisor",
-      "links": [
-        {
-          "url": "https://cs.rin.ru/forum/download/file.php?id=199921",
-          "host": "cs.rin.ru",
-          "label": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT.7z",
-          "role": null,
-          "sha256": "3c9431c7ce44f83923d69b47d8f92e2a72ac67924b82a0531dfee3dd92ae14f0",
-          "size": 15542731,
-          "filename": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT.7z"
-        },
-        {
-          "url": "https://vikingfile.com/f/9RozNmfJ1V",
-          "host": "vikingfile.com",
-          "label": "Game files",
-          "role": "Game files",
-          "sha256": null,
-          "size": null,
-          "filename": null
-        }
-      ],
-      "sourceTopicId": 152411,
-      "sourcePostId": 3644208,
-      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644208#p3644208",
-      "postedAt": null,
-      "text": "Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT Attachment: Jurassic.World.Evolution.3.Update.v1.6.3.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 120 times Game files: https://vikingfile.com/f/9RozNmfJ1V The release is for the Steam build 27269404 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
-      "packageTypes": [
-        "game-files"
-      ],
-      "cpuRequirements": [],
-      "supportedCpuVendors": [],
-      "edition": null,
-      "includesDlc": null,
-      "isLatestVersion": false,
-      "updateNotes": [],
-      "supersedesPreviousLink": false,
-      "nfoReleaseDate": null,
-      "shopReleaseDate": null,
-      "nfoReleaseType": null,
-      "nfoKind": null,
-      "nfoFormat": null,
-      "protection": null,
-      "hashAlgorithm": null,
-      "hashValue": null,
-      "requiresConfirmation": true
-    },
-    {
-      "provider": "cs.rin.ru",
-      "title": "Planet Coaster 2",
-      "releaseName": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT",
-      "gameTitle": "Planet Coaster 2",
-      "steamAppId": null,
-      "buildId": "27206831",
-      "version": null,
-      "sha256": null,
-      "author": "artifact",
-      "releaseType": "hypervisor",
-      "links": [
-        {
-          "url": "https://cs.rin.ru/forum/download/file.php?id=199890",
-          "host": "cs.rin.ru",
-          "label": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT.7z",
-          "role": null,
-          "sha256": "91f229e575e6ca15ad4fcac3ae5bccc9caf1337d94381265476d5fe651116981",
-          "size": 15431857,
-          "filename": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT.7z"
-        },
-        {
-          "url": "https://vikingfile.com/f/pi9aaKC0dv",
-          "host": "vikingfile.com",
-          "label": "Game files",
-          "role": "Game files",
-          "sha256": null,
-          "size": null,
-          "filename": null
-        }
-      ],
-      "sourceTopicId": 142014,
-      "sourcePostId": 3644187,
-      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644187#p3644187",
-      "postedAt": null,
-      "text": "Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT Attachment: Planet.Coaster.2.Update.v1.13.2.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 80 times Game files: https://vikingfile.com/f/pi9aaKC0dv The release is for the Steam build 27206831 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
-      "packageTypes": [
-        "game-files"
-      ],
-      "cpuRequirements": [],
-      "supportedCpuVendors": [],
-      "edition": null,
-      "includesDlc": null,
-      "isLatestVersion": false,
-      "updateNotes": [],
-      "supersedesPreviousLink": false,
-      "nfoReleaseDate": null,
-      "shopReleaseDate": null,
-      "nfoReleaseType": null,
-      "nfoKind": null,
-      "nfoFormat": null,
-      "protection": null,
-      "hashAlgorithm": null,
-      "hashValue": null,
-      "requiresConfirmation": true
-    },
-    {
-      "provider": "cs.rin.ru",
-      "title": "Planet Zoo 2",
-      "releaseName": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT",
-      "gameTitle": "Planet Zoo 2",
-      "steamAppId": null,
-      "buildId": "27267441",
-      "version": null,
-      "sha256": null,
-      "author": "artifact",
-      "releaseType": "hypervisor",
-      "links": [
-        {
-          "url": "https://cs.rin.ru/forum/download/file.php?id=199883",
-          "host": "cs.rin.ru",
-          "label": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT.7z",
-          "role": null,
-          "sha256": "403dc139e0320e22013e14f0a9d0a208b4563cea8fd84ba26631cbb26862354c",
-          "size": 15542659,
-          "filename": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT.7z"
-        },
-        {
-          "url": "https://vikingfile.com/f/7uVTLTJlvn",
-          "host": "vikingfile.com",
-          "label": "Game files",
-          "role": "Game files",
-          "sha256": null,
-          "size": null,
-          "filename": null
-        }
-      ],
-      "sourceTopicId": 156435,
-      "sourcePostId": 3644103,
-      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3644103#p3644103",
-      "postedAt": null,
-      "text": "Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT Attachment: Planet.Zoo.2.Update.v1.0.15.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 102 times Game files: https://vikingfile.com/f/7uVTLTJlvn The release is for the Steam build 27267441 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
-      "packageTypes": [
-        "game-files"
-      ],
-      "cpuRequirements": [],
-      "supportedCpuVendors": [],
-      "edition": null,
-      "includesDlc": null,
-      "isLatestVersion": false,
-      "updateNotes": [],
-      "supersedesPreviousLink": false,
-      "nfoReleaseDate": null,
-      "shopReleaseDate": null,
-      "nfoReleaseType": null,
-      "nfoKind": null,
-      "nfoFormat": null,
-      "protection": null,
-      "hashAlgorithm": null,
-      "hashValue": null,
-      "requiresConfirmation": true
-    },
-    {
-      "provider": "cs.rin.ru",
-      "title": "WWE 2K26",
-      "releaseName": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT",
-      "gameTitle": "WWE 2K26",
-      "steamAppId": null,
-      "buildId": "26478166",
-      "version": null,
-      "sha256": null,
-      "author": "artifact",
-      "releaseType": "hypervisor",
-      "links": [
-        {
-          "url": "https://cs.rin.ru/forum/download/file.php?id=199817",
-          "host": "cs.rin.ru",
-          "label": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT.7z",
-          "role": null,
-          "sha256": "86cbb2500a4c08e37010712c56956cadbd7b49f2d421275b8d2c802924c7d8dd",
-          "size": 18963377,
-          "filename": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT.7z"
-        },
-        {
-          "url": "https://vikingfile.com/f/1FpojR313a",
-          "host": "vikingfile.com",
-          "label": "Game files",
-          "role": "Game files",
-          "sha256": null,
-          "size": null,
-          "filename": null
-        }
-      ],
-      "sourceTopicId": 159345,
-      "sourcePostId": 3643515,
-      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3643515#p3643515",
-      "postedAt": null,
-      "text": "WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT Attachment: WWE.2K26.Update.v1.21.Crack.Only-ARTIFACT.7z [18.08 MiB] Downloaded 16 times Game files: https://vikingfile.com/f/1FpojR313a The release is for the Steam build 26478166 Credits to highernowama for the unlocker. This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
-      "packageTypes": [
-        "game-files"
-      ],
-      "cpuRequirements": [],
-      "supportedCpuVendors": [],
-      "edition": null,
-      "includesDlc": null,
-      "isLatestVersion": false,
-      "updateNotes": [],
-      "supersedesPreviousLink": false,
-      "nfoReleaseDate": null,
-      "shopReleaseDate": null,
-      "nfoReleaseType": null,
-      "nfoKind": null,
-      "nfoFormat": null,
-      "protection": null,
-      "hashAlgorithm": null,
-      "hashValue": null,
-      "requiresConfirmation": true
-    },
-    {
-      "provider": "cs.rin.ru",
       "title": "Crimson Desert Enhanced",
-      "releaseName": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT",
+      "releaseName": "Crimson.Desert.Enhanced.Update.v2.07.03.Crack.Only-ARTIFACT",
       "gameTitle": "Crimson Desert Enhanced",
       "steamAppId": null,
-      "buildId": "27311688",
+      "buildId": "27471346",
       "version": null,
       "sha256": null,
       "author": "artifact",
       "releaseType": "hypervisor",
       "links": [
         {
-          "url": "https://cs.rin.ru/forum/download/file.php?id=199668",
+          "url": "https://cs.rin.ru/forum/download/file.php?id=200225",
           "host": "cs.rin.ru",
-          "label": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT.7z",
+          "label": "Crimson.Desert.Enhanced.Update.v2.07.03.Crack.Only-ARTIFACT.7z",
           "role": null,
-          "sha256": "f9d7b859523115f46639631c910959205babc6055e8ef2fa1802d4d667be7ef3",
-          "size": 15539241,
-          "filename": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT.7z"
+          "sha256": "f092176de32e27b682a88952e56408b623bb5d56e1f00cfdab3bcfe0e6d15abc",
+          "size": 15539266,
+          "filename": "Crimson.Desert.Enhanced.Update.v2.07.03.Crack.Only-ARTIFACT.7z"
         },
         {
-          "url": "https://vikingfile.com/f/0I5dEXbogK",
+          "url": "https://vikingfile.com/f/lxFetGdgi8",
           "host": "vikingfile.com",
           "label": "Game files",
           "role": "Game files",
@@ -16186,11 +16242,11 @@
           "filename": null
         }
       ],
-      "sourceTopicId": 145140,
-      "sourcePostId": 3642165,
-      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3642165#p3642165",
+      "sourceTopicId": 160311,
+      "sourcePostId": 3646894,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3646894#p3646894",
       "postedAt": null,
-      "text": "Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.07.01.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 776 times Game files: https://vikingfile.com/f/0I5dEXbogK The release is for the Steam build 27311688 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "text": "Crimson.Desert.Enhanced.Update.v2.07.03.Crack.Only-ARTIFACT Attachment: Crimson.Desert.Enhanced.Update.v2.07.03.Crack.Only-ARTIFACT.7z [14.82 MiB] Downloaded 32 times Game files: https://vikingfile.com/f/lxFetGdgi8 The release is for the Steam build 27471346 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
       "packageTypes": [
         "game-files"
       ],
