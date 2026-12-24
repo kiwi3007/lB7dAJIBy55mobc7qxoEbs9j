@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-19T20:31:00.772433+00:00",
+  "generatedAt": "2026-12-24T20:33:31.015243+00:00",
   "provider": "cs.rin.ru",
   "sourceForum": null,
-  "discoveredTopics": 26,
+  "discoveredTopics": 2,
   "releases": [
     {
       "provider": "cs.rin.ru",
@@ -16199,6 +16199,62 @@
       "edition": null,
       "includesDlc": null,
       "isLatestVersion": true,
+      "updateNotes": [],
+      "supersedesPreviousLink": false,
+      "nfoReleaseDate": null,
+      "shopReleaseDate": null,
+      "nfoReleaseType": null,
+      "nfoKind": null,
+      "nfoFormat": null,
+      "protection": null,
+      "hashAlgorithm": null,
+      "hashValue": null,
+      "requiresConfirmation": true
+    },
+    {
+      "provider": "cs.rin.ru",
+      "title": "Two Point Museum",
+      "releaseName": "Two.Point.Museum.Update.v13.0.253786.Crack.Only-ARTIFACT",
+      "gameTitle": "Two Point Museum",
+      "steamAppId": null,
+      "buildId": "27401327",
+      "version": null,
+      "sha256": null,
+      "author": "artifact",
+      "releaseType": "hypervisor",
+      "links": [
+        {
+          "url": "https://cs.rin.ru/forum/download/file.php?id=200512",
+          "host": "cs.rin.ru",
+          "label": "Two.Point.Museum.Update.v13.0.253786.Crack.Only-ARTIFACT.7z",
+          "role": null,
+          "sha256": "26022466af37eb15616c46d5135e12b7f9d63d3c0033f0244649e2c9943f3a25",
+          "size": 15431076,
+          "filename": "Two.Point.Museum.Update.v13.0.253786.Crack.Only-ARTIFACT.7z"
+        },
+        {
+          "url": "https://vikingfile.com/f/EC8ZvsAXeY",
+          "host": "vikingfile.com",
+          "label": "Game files",
+          "role": "Game files",
+          "sha256": null,
+          "size": null,
+          "filename": null
+        }
+      ],
+      "sourceTopicId": 160311,
+      "sourcePostId": 3649057,
+      "sourceUrl": "https://cs.rin.ru/forum/viewtopic.php?p=3649057#p3649057",
+      "postedAt": null,
+      "text": "Two.Point.Museum.Update.v13.0.253786.Crack.Only-ARTIFACT Attachment: Two.Point.Museum.Update.v13.0.253786.Crack.Only-ARTIFACT.7z [14.72 MiB] Downloaded 80 times Game files: https://vikingfile.com/f/EC8ZvsAXeY The release is for the Steam build 27401327 This post includes a EXPERIMENTAL hypervisor-based release. You might encounter a BSOD. Read the following topics for hypervisor releases information viewtopic.php?f=10&t=156419 viewtopic.php?f=14&t=156407 Any problem you might have with this release go only to the designated topic below: viewtopic.php?t=156435",
+      "packageTypes": [
+        "game-files"
+      ],
+      "cpuRequirements": [],
+      "supportedCpuVendors": [],
+      "edition": null,
+      "includesDlc": null,
+      "isLatestVersion": false,
       "updateNotes": [],
       "supersedesPreviousLink": false,
       "nfoReleaseDate": null,
